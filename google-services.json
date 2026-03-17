@@ -1,0 +1,19 @@
+{
+  "_comment": "This is a placeholder. Replace with your actual google-services.json from Firebase/AdMob console",
+  "project_info": {
+    "project_number": "000000000000",
+    "project_id": "lunari-app-placeholder",
+    "storage_bucket": "lunari-app-placeholder.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:000000000000:android:0000000000000000000000",
+        "android_client_info": {
+          "package_name": "com.lunari.app"
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
